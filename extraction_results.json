@@ -1,0 +1,627 @@
+[
+  {
+    "file_name": "PLN21_069_Plans_Civil.pdf",
+    "file_path": "/Users/jcdang/test-gemini/diagrams/PLN21_069_Plans_Civil.pdf",
+    "total_pages": 9,
+    "pages": [
+      {
+        "page_number": 1,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "GRADING AND DRAINAGE PLAN",
+            "bbox": {
+              "x1": 5151,
+              "y1": 2671,
+              "x2": 5313,
+              "y2": 3029
+            }
+          },
+          "sheet_number": {
+            "value": "C1",
+            "bbox": {
+              "x1": 5171,
+              "y1": 3390,
+              "x2": 5255,
+              "y2": 3496
+            }
+          },
+          "project_name": {
+            "value": "PROCTOR RESIDENC",
+            "bbox": {
+              "x1": 5065,
+              "y1": 1634,
+              "x2": 5138,
+              "y2": 2237
+            }
+          },
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5093,
+              "y1": 3148,
+              "x2": 5179,
+              "y2": 3180
+            }
+          },
+          "scale": {
+            "value": "1\" = 20'",
+            "bbox": {
+              "x1": 5093,
+              "y1": 3215,
+              "x2": 5207,
+              "y2": 3247
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 2,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "DRIVEWAY CENTERLINE PROFILE, SITE SECTION",
+            "bbox": {
+              "x1": 5106,
+              "y1": 2567,
+              "x2": 5259,
+              "y2": 3025
+            }
+          },
+          "sheet_number": {
+            "value": "C2",
+            "bbox": {
+              "x1": 5108,
+              "y1": 3412,
+              "x2": 5244,
+              "y2": 3483
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5067,
+              "y1": 3114,
+              "x2": 5149,
+              "y2": 3144
+            }
+          },
+          "scale": {
+            "value": "1\" = 10'",
+            "bbox": {
+              "x1": 5067,
+              "y1": 3198,
+              "x2": 5289,
+              "y2": 3228
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 3,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "SITE SECTIONS",
+            "bbox": {
+              "x1": 4646,
+              "y1": 2725,
+              "x2": 4719,
+              "y2": 3047
+            }
+          },
+          "sheet_number": {
+            "value": "C3",
+            "bbox": {
+              "x1": 4570,
+              "y1": 3390,
+              "x2": 4702,
+              "y2": 3459
+            }
+          },
+          "project_name": {
+            "value": "PROCTOR RESIDENC",
+            "bbox": {
+              "x1": 4464,
+              "y1": 1496,
+              "x2": 4527,
+              "y2": 2219
+            }
+          },
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 4726,
+              "y1": 3126,
+              "x2": 4803,
+              "y2": 3155
+            }
+          },
+          "scale": {
+            "value": "1\" = 10'",
+            "bbox": {
+              "x1": 4726,
+              "y1": 3209,
+              "x2": 4816,
+              "y2": 3241
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 4,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "EROSION AND SEDIMENT CONTROL PLAN",
+            "bbox": {
+              "x1": 4931,
+              "y1": 2718,
+              "x2": 5181,
+              "y2": 3135
+            }
+          },
+          "sheet_number": {
+            "value": "C4 OF 17 SHEETS",
+            "bbox": {
+              "x1": 5093,
+              "y1": 3362,
+              "x2": 5350,
+              "y2": 3513
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5093,
+              "y1": 3150,
+              "x2": 5201,
+              "y2": 3189
+            }
+          },
+          "scale": {
+            "value": "1\" = 20'",
+            "bbox": {
+              "x1": 5093,
+              "y1": 3209,
+              "x2": 5315,
+              "y2": 3245
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 5,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "CIVIL DETAILS, NOTES AND SPECIFICATIONS",
+            "bbox": {
+              "x1": 5155,
+              "y1": 2571,
+              "x2": 5259,
+              "y2": 3114
+            }
+          },
+          "sheet_number": {
+            "value": "17",
+            "bbox": {
+              "x1": 5227,
+              "y1": 3479,
+              "x2": 5253,
+              "y2": 3509
+            }
+          },
+          "project_name": {
+            "value": "PROCTOR RESIDENC",
+            "bbox": {
+              "x1": 4721,
+              "y1": 1671,
+              "x2": 5013,
+              "y2": 1720
+            }
+          },
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5067,
+              "y1": 3157,
+              "x2": 5147,
+              "y2": 3191
+            }
+          },
+          "scale": {
+            "value": "VARIES",
+            "bbox": {
+              "x1": 5069,
+              "y1": 3219,
+              "x2": 5160,
+              "y2": 3252
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 6,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "COUNTY STANDARD COVER SHEET, VICINITY MAP, & PROJECT INFO",
+            "bbox": {
+              "x1": 5110,
+              "y1": 2511,
+              "x2": 5270,
+              "y2": 3107
+            }
+          },
+          "sheet_number": {
+            "value": "T1",
+            "bbox": {
+              "x1": 5108,
+              "y1": 3412,
+              "x2": 5216,
+              "y2": 3470
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5097,
+              "y1": 3150,
+              "x2": 5162,
+              "y2": 3178
+            }
+          },
+          "scale": {
+            "value": "NOT TO SCALE",
+            "bbox": {
+              "x1": 5097,
+              "y1": 3206,
+              "x2": 5313,
+              "y2": 3234
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 7,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "SITE PLAN",
+            "bbox": {
+              "x1": 5188,
+              "y1": 2705,
+              "x2": 5244,
+              "y2": 2954
+            }
+          },
+          "sheet_number": {
+            "value": "T2",
+            "bbox": {
+              "x1": 5110,
+              "y1": 3394,
+              "x2": 5248,
+              "y2": 3468
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5112,
+              "y1": 3150,
+              "x2": 5292,
+              "y2": 3176
+            }
+          },
+          "scale": {
+            "value": "1\" = 40'",
+            "bbox": {
+              "x1": 5114,
+              "y1": 3198,
+              "x2": 5298,
+              "y2": 3226
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 8,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "BEST MANAGEMENT PRACTICES & EROSION CONTROL DETAILS",
+            "bbox": {
+              "x1": 5177,
+              "y1": 2530,
+              "x2": 5281,
+              "y2": 3088
+            }
+          },
+          "sheet_number": {
+            "value": "BMP1",
+            "bbox": {
+              "x1": 5119,
+              "y1": 3390,
+              "x2": 5253,
+              "y2": 3459
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5097,
+              "y1": 3118,
+              "x2": 5158,
+              "y2": 3148
+            }
+          },
+          "scale": {
+            "value": "NTS",
+            "bbox": {
+              "x1": 5097,
+              "y1": 3202,
+              "x2": 5151,
+              "y2": 3232
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      },
+      {
+        "page_number": 9,
+        "image_width": 5400,
+        "image_height": 3600,
+        "diagram_info": {
+          "page_name": {
+            "value": "Practices and Erosion Control Details Sheet 2",
+            "bbox": {
+              "x1": 3240,
+              "y1": 3265,
+              "x2": 4505,
+              "y2": 3364
+            }
+          },
+          "sheet_number": {
+            "value": "BMP2",
+            "bbox": {
+              "x1": 5132,
+              "y1": 3379,
+              "x2": 5302,
+              "y2": 3461
+            }
+          },
+          "project_name": null,
+          "date": {
+            "value": "4-2-21",
+            "bbox": {
+              "x1": 5222,
+              "y1": 3126,
+              "x2": 5339,
+              "y2": 3155
+            }
+          },
+          "scale": {
+            "value": "NTS",
+            "bbox": {
+              "x1": 5261,
+              "y1": 3206,
+              "x2": 5326,
+              "y2": 3237
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 3240,
+            "y1": 1440,
+            "x2": 5400,
+            "y2": 3600
+          },
+          "confidence": "high"
+        }
+      }
+    ]
+  },
+  {
+    "file_name": "hc-becknell-industrial-kimley-horn.png",
+    "file_path": "/Users/jcdang/test-gemini/diagrams/hc-becknell-industrial-kimley-horn.png",
+    "total_pages": 1,
+    "pages": [
+      {
+        "page_number": 1,
+        "image_width": 900,
+        "image_height": 614,
+        "diagram_info": {
+          "page_name": {
+            "value": "OVERALL HORIZONTAL CONTROL",
+            "bbox": {
+              "x1": 844,
+              "y1": 367,
+              "x2": 879,
+              "y2": 439
+            }
+          },
+          "sheet_number": {
+            "value": "C1.0",
+            "bbox": {
+              "x1": 864,
+              "y1": 594,
+              "x2": 879,
+              "y2": 602
+            }
+          },
+          "project_name": {
+            "value": "BECKNELL INDUSTRIAL @ HOWDY WELLS AVE & BEESLEY DR.",
+            "bbox": {
+              "x1": 801,
+              "y1": 482,
+              "x2": 843,
+              "y2": 536
+            }
+          },
+          "date": {
+            "value": "3/2/2020",
+            "bbox": {
+              "x1": 848,
+              "y1": 306,
+              "x2": 855,
+              "y2": 328
+            }
+          },
+          "scale": {
+            "value": "1=300'",
+            "bbox": {
+              "x1": 857,
+              "y1": 306,
+              "x2": 864,
+              "y2": 317
+            }
+          },
+          "revision": null,
+          "title_block_region": {
+            "x1": 540,
+            "y1": 245,
+            "x2": 900,
+            "y2": 614
+          },
+          "confidence": "high"
+        }
+      }
+    ]
+  },
+  {
+    "file_name": "hc-coppersage-gcwallace.png",
+    "file_path": "/Users/jcdang/test-gemini/diagrams/hc-coppersage-gcwallace.png",
+    "total_pages": 1,
+    "pages": [
+      {
+        "page_number": 1,
+        "image_width": 1674,
+        "image_height": 1140,
+        "diagram_info": {
+          "page_name": {
+            "value": "HORIZONTAL CONTROL SHEET",
+            "bbox": {
+              "x1": 1615,
+              "y1": 817,
+              "x2": 1629,
+              "y2": 994
+            }
+          },
+          "sheet_number": {
+            "value": "C3.01",
+            "bbox": {
+              "x1": 1584,
+              "y1": 1070,
+              "x2": 1627,
+              "y2": 1091
+            }
+          },
+          "project_name": {
+            "value": "COPPER SAGE INDUSTRIAL WEST",
+            "bbox": {
+              "x1": 1585,
+              "y1": 881,
+              "x2": 1598,
+              "y2": 1081
+            }
+          },
+          "date": {
+            "value": "07-03-12",
+            "bbox": {
+              "x1": 1643,
+              "y1": 498,
+              "x2": 1651,
+              "y2": 530
+            }
+          },
+          "scale": null,
+          "revision": null,
+          "title_block_region": {
+            "x1": 1004,
+            "y1": 456,
+            "x2": 1674,
+            "y2": 1140
+          },
+          "confidence": "high"
+        }
+      }
+    ]
+  }
+]
