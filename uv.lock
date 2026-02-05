@@ -371,6 +371,7 @@ dependencies = [
     { name = "pillow" },
     { name = "pymupdf" },
     { name = "python-dotenv" },
+    { name = "tenacity" },
 ]
 
 [package.metadata]
@@ -382,6 +383,7 @@ requires-dist = [
     { name = "pillow", specifier = ">=12.1.0" },
     { name = "pymupdf", specifier = ">=1.26.7" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
+    { name = "tenacity", specifier = ">=9.0.0" },
 ]
 
 [[package]]
